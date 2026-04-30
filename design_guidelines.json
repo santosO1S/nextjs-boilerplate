@@ -1,0 +1,158 @@
+{
+  "project_name": "Viviane Almeida Studio",
+  "app_type": "marketing_site",
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy)",
+  "language": "pt-BR",
+  "design_vision": {
+    "concept": "A modern, high-end editorial approach to beauty salon web design. Breaking away from the cliché black-and-gold, we embrace organic luxury—think soft sand, charcoal, and subtle clay/champagne tones. It feels like an artisanal, premium self-care sanctuary. The typography pairs a sophisticated serif for headings with a clean geometric sans for readability.",
+    "emotion": "Calm, trust, sophistication, professional care, and enduring beauty."
+  },
+  "typography": {
+    "fonts": {
+      "headings": "Cormorant Garamond",
+      "body": "Outfit",
+      "import_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+    },
+    "hierarchy": {
+      "h1": "text-5xl sm:text-6xl md:text-7xl font-light tracking-tighter leading-[1.1]",
+      "h2": "text-3xl sm:text-4xl md:text-5xl font-light tracking-tight leading-tight",
+      "h3": "text-2xl sm:text-3xl font-medium tracking-tight",
+      "body": "text-base md:text-lg font-light leading-relaxed",
+      "overline": "text-xs md:text-sm uppercase tracking-[0.2em] font-medium"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#F8F6F4",
+      "secondary": "#EFEBE6",
+      "dark_footer": "#2A2725"
+    },
+    "text": {
+      "primary": "#2A2725",
+      "secondary": "#6C655D",
+      "inverse": "#F8F6F4"
+    },
+    "brand": {
+      "primary": "#C8B0A1",
+      "primary_hover": "#B98C76",
+      "accent": "#9F8271"
+    },
+    "borders": {
+      "light": "rgba(42, 39, 37, 0.1)",
+      "medium": "rgba(42, 39, 37, 0.2)"
+    }
+  },
+  "layout": {
+    "spacing_strategy": "Generous spacing. Sections use py-24 or py-32. Elements breathe. Padding is 2x standard.",
+    "container_max_width": "max-w-7xl mx-auto px-6 md:px-12",
+    "corners": "rounded-2xl or rounded-full for softer organic feel, avoid hard sharp edges",
+    "grid_system": "Bento grids with asymmetry for gallery and about sections."
+  },
+  "sections_and_components": [
+    {
+      "name": "Header & Navigation",
+      "style": "Crystal Glassmorphism",
+      "classes": "fixed top-0 w-full z-50 backdrop-blur-xl bg-[#F8F6F4]/80 border-b border-[#2A2725]/5 transition-all",
+      "details": "Logo text 'VA' in Cormorant Garamond. Links hidden in hamburger on mobile, visible on desktop. CTA button: 'Agendar' mapping to WhatsApp."
+    },
+    {
+      "name": "Hero Section",
+      "style": "Full-width image split or organic bento",
+      "details": "Large hero image on the right (hair_texture_hero), typography on the left. Headline: 'Beleza que nasce da saúde dos seus fios.' Subhead: 'Especialista em alisamentos e tratamentos personalizados.' CTA: 'Agende sua Avaliação' (data-testid='hero-whatsapp-btn')."
+    },
+    {
+      "name": "Bem-Vinda (About Viviane)",
+      "style": "Asymmetrical Layout",
+      "details": "Image of Viviane overlapping a soft #EFEBE6 color block. Title: 'Bem vinda ao meu studio.' Copy highlights her personalized protocols and focus on lasting results. Use 'salon_still_life' image as a secondary floating accent."
+    },
+    {
+      "name": "Serviços (Pricing)",
+      "style": "Minimalist Cards / List",
+      "details": "Avoid heavy box shadows. Use 1px borders (border-[#2A2725]/10) and soft background hover states. List: Progressiva Orgânica (R$120+), Progressiva com Formol (R$150+), Retoque de Raiz (R$150-180)."
+    },
+    {
+      "name": "Guia de Comprimentos",
+      "style": "Pill / Chip Grid",
+      "details": "Instead of a boring list, present lengths (Extra Curto, Curto, Médio, Longo, Extra Longo, Rapunzel) as interactive, beautifully padded pills or a clean 2x3 bento grid with subtle line-art icons or just beautiful typography."
+    },
+    {
+      "name": "Resultados (Gallery)",
+      "style": "Masonry Grid",
+      "details": "Showcase straight hair results. 2 to 3 large images with elegant rounded corners. Slight parallax effect on scroll."
+    },
+    {
+      "name": "Contato & Localização",
+      "style": "Dark Section",
+      "classes": "bg-[#2A2725] text-[#F8F6F4]",
+      "details": "Creates high contrast. Links to Instagram, WhatsApp, Email. Address text clearly legible. Large 'Let's Talk' typography approach."
+    },
+    {
+      "name": "Floating WhatsApp CTA",
+      "style": "Fixed FAB",
+      "details": "Bottom right fixed button. Uses brand colors (not standard green, to keep it elegant, but with a subtle green dot for 'online' status). data-testid='floating-wa-btn'."
+    }
+  ],
+  "media_urls": [
+    {
+      "category": "hero",
+      "description": "Macro sleek healthy brunette hair for main hero visual",
+      "url": "https://static.prod-images.emergentagent.com/jobs/a8a5a252-7a19-4185-83e4-cb5d0c2127f1/images/37383a3e2af5c1794f038434172d73c4e3212d123339cac47b4015ee979c0a31.png"
+    },
+    {
+      "category": "about_viviane",
+      "description": "Professional portrait placeholder for Viviane",
+      "url": "https://images.unsplash.com/photo-1586391975091-40b8eb04bfc7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxsYXRpbmElMjB3b21hbiUyMHNtaWxpbmclMjBwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3Nzc1MzY3MzN8MA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "about_accent",
+      "description": "Salon still life for textural accent in about section",
+      "url": "https://static.prod-images.emergentagent.com/jobs/a8a5a252-7a19-4185-83e4-cb5d0c2127f1/images/e46a8f65382f3513942b9662c1ecd50b64edfdcdca95302298d927431c8e05a0.png"
+    },
+    {
+      "category": "background_texture",
+      "description": "Abstract silk background for services or spacing layers",
+      "url": "https://static.prod-images.emergentagent.com/jobs/a8a5a252-7a19-4185-83e4-cb5d0c2127f1/images/ce737318796cfc71ad617eed908a137d21396c7017723e195a631d01206a6928.png"
+    },
+    {
+      "category": "gallery_1",
+      "description": "Straight hair result 1",
+      "url": "https://images.unsplash.com/photo-1730740505665-511513481bce?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwzfHxzdHJhaWdodCUyMGhhaXIlMjBiYWNrJTIwdmlldyUyMGJydW5ldHRlfGVufDB8fHx8MTc3NzUzNjczM3ww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "gallery_2",
+      "description": "Straight hair result 2",
+      "url": "https://images.unsplash.com/photo-1643604366389-97233678a75f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxzdHJhaWdodCUyMGhhaXIlMjBiYWNrJTIwdmlldyUyMGJydW5ldHRlfGVufDB8fHx8MTc3NzUzNjczM3ww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "category": "contact_bg",
+      "description": "Minimalist salon interior",
+      "url": "https://images.unsplash.com/photo-1719760518176-e124a5bcd025?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYmVhdXR5JTIwc2Fsb24lMjBpbnRlcmlvciUyMGVhcnRoJTIwdG9uZXN8ZW58MHx8fHwxNzc3NTM2NzMzfDA&ixlib=rb-4.1.0&q=85"
+    }
+  ],
+  "interactions": {
+    "hover_states": "Soft scaling (scale-105) on gallery images. Text color shift to #B98C76 on links. Buttons fill with slightly darker tone.",
+    "scroll_animations": "Elements should gently fade and slide up (using framer-motion) with y: 20, opacity: 0 to y: 0, opacity: 1 and relaxed spring transitions.",
+    "accessibility": "Always ensure contrast ratios. Keep text dark on the light background."
+  },
+  "testing_attributes": {
+    "rules": "All interactive elements MUST have a data-testid attribute.",
+    "examples": [
+      "data-testid='hero-whatsapp-btn'",
+      "data-testid='nav-services-link'",
+      "data-testid='floating-wa-btn'",
+      "data-testid='footer-instagram-link'"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use framer-motion for smooth entrance animations on scroll. Add lenis for smooth scrolling.",
+    "Do NOT use standard Shadcn cards with thick borders or heavy shadows. Build custom organic cards using standard divs with p-8, rounded-2xl, and 1px borders of border-black/5.",
+    "Implement the provided Cormorant Garamond for headings and Outfit for body text.",
+    "The primary call to action everywhere is WhatsApp scheduling. The link should be formatted as https://wa.me/5511975501809.",
+    "In the 'Comprimento do Cabelo' section, present the options visually pleasingly, maybe as a horizontal staggered list or soft pill-shaped cards.",
+    "Ensure the design remains 'mobile-first', as most traffic will come from Instagram.",
+    "Replace generic placeholder text with the actual copy from the problem statement (Bem Vinda, progressiva orgânica, formol, etc).",
+    "Install lucide-react for elegant thin icons (e.g., MapPin, Instagram, Mail, Phone).",
+    "Do not invent new sections. Follow the exact services and prices provided."
+  ]
+}
