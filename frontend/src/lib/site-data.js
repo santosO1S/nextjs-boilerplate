@@ -56,7 +56,7 @@ export const SERVICE_GROUPS = [
   {
     id: "terapias",
     title: "Terapias Capilares",
-    overline: "Saúde & nutrição",
+    overline: "Reconstrução & cauterização",
     intro:
       "Procedimentos voltados à recuperação, nutrição e fortalecimento da fibra capilar, promovendo saúde, brilho e equilíbrio aos fios.",
     services: [
@@ -91,6 +91,139 @@ export const SERVICE_GROUPS = [
         description:
           "Cauterização completa com camadas extras de nutrição, ideal para devolver maciez, brilho e o alinhamento natural da fibra.",
         priceFrom: "R$ 180",
+      },
+    ],
+  },
+  {
+    id: "tratamentos",
+    title: "Tratamentos & Hidratação",
+    overline: "Saúde dos fios",
+    intro:
+      "Hidratação, nutrição, detox e cronograma capilar — protocolos que devolvem maciez, brilho e equilíbrio à fibra capilar.",
+    services: [
+      {
+        id: "hidratacao",
+        name: "Hidratação",
+        subtitle: "Reposição hídrica",
+        description:
+          "Tratamento de reposição hídrica que devolve maciez, leveza e brilho aos fios ressecados, restaurando o aspecto saudável e sedoso.",
+        priceFrom: "R$ 60",
+      },
+      {
+        id: "nutricao-essencial",
+        name: "Nutrição Essencial",
+        subtitle: "Reposição de lipídios",
+        description:
+          "Procedimento focado na reposição de lipídios essenciais — auxilia na redução do frizz, controle do ressecamento e na maleabilidade dos fios.",
+        priceFrom: "R$ 60",
+      },
+      {
+        id: "detox-essencial",
+        name: "Detox Capilar Essencial",
+        subtitle: "Limpeza profunda",
+        description:
+          "Limpeza profunda do couro cabeludo e dos fios, removendo resíduos acumulados, excesso de oleosidade e preparando o cabelo para outros procedimentos.",
+        priceFrom: "R$ 80",
+      },
+      {
+        id: "detox-premium",
+        name: "Detox Capilar Premium",
+        subtitle: "Detox completo",
+        description:
+          "Versão completa do detox, com etapas extras de equilíbrio do couro cabeludo e finalização para potencializar os tratamentos seguintes.",
+        priceFrom: "R$ 120",
+      },
+      {
+        id: "cronograma-3",
+        name: "Cronograma Capilar — 3 sessões",
+        subtitle: "Plano completo",
+        description:
+          "Protocolo personalizado que intercala hidratação, nutrição e reconstrução, promovendo recuperação gradual e manutenção contínua da saúde dos fios.",
+        priceFrom: "R$ 180",
+      },
+      {
+        id: "cronograma-4",
+        name: "Cronograma Capilar — 4 sessões",
+        subtitle: "Plano estendido",
+        description:
+          "Versão estendida do cronograma capilar, ideal para fios muito comprometidos que precisam de uma jornada mais longa de recuperação.",
+        priceFrom: "R$ 240",
+      },
+    ],
+  },
+  {
+    id: "coloracao",
+    title: "Serviços de Coloração",
+    overline: "Cor & luminosidade",
+    intro:
+      "Tonalização e banho de brilho para realçar a sua cor com sofisticação, profundidade e brilho natural.",
+    services: [
+      {
+        id: "tonalizacao-cliente",
+        name: "Tonalização — Tinta da Cliente",
+        subtitle: "Você traz, eu aplico",
+        description:
+          "Técnica de clareamento suave que realça cabelos castanhos com pontos de luz estratégicos. Brilho, profundidade e naturalidade, mantendo a base escura para um efeito moderno e sofisticado.",
+        priceFrom: "R$ 90",
+      },
+      {
+        id: "tonalizacao-salao",
+        name: "Tonalização — Tinta do Salão",
+        subtitle: "Produto incluso",
+        description:
+          "Mesma técnica de tonalização, com tinta profissional do salão já incluída no valor — sem se preocupar em comprar nada.",
+        priceFrom: "R$ 110",
+      },
+      {
+        id: "banho-brilho-cliente",
+        name: "Banho de Brilho — Tinta da Cliente",
+        subtitle: "Reviva sua cor",
+        description:
+          "Tratamento que intensifica a cor, devolve luminosidade e deixa os fios mais saudáveis e sedosos. Ideal para revitalizar fios opacos e manter a cor sempre vibrante.",
+        priceFrom: "R$ 100",
+      },
+      {
+        id: "banho-brilho-salao",
+        name: "Banho de Brilho — Tinta do Salão",
+        subtitle: "Produto incluso",
+        description:
+          "Banho de brilho completo com tinta profissional do salão inclusa, para um resultado uniforme e duradouro.",
+        priceFrom: "R$ 130",
+      },
+    ],
+  },
+  {
+    id: "outros",
+    title: "Outros Serviços",
+    overline: "Beleza no dia a dia",
+    intro:
+      "Cortes, escova, babyliss e penteados — finalizações que valorizam o seu visual em qualquer ocasião.",
+    services: [
+      {
+        id: "cortes",
+        name: "Cortes",
+        subtitle: "Forma & movimento",
+        description:
+          "Cortes pensados para valorizar o formato do rosto e o movimento natural dos fios — femininos, masculinos e infantis.",
+        priceFrom: "A partir de R$ 60",
+        note: "Valor pode variar conforme o tamanho e o volume do cabelo.",
+      },
+      {
+        id: "escova-babyliss",
+        name: "Escova ou Babyliss",
+        subtitle: "Finalização perfeita",
+        description:
+          "Escova lisa, modelada ou ondas com babyliss — para o dia a dia, eventos ou aquele clique que pede um cabelo impecável.",
+        priceFrom: "A partir de R$ 70",
+        note: "Valor pode variar conforme o tamanho e o volume do cabelo.",
+      },
+      {
+        id: "penteados",
+        name: "Penteados",
+        subtitle: "Festas & ocasiões especiais",
+        description:
+          "Penteados sob medida para casamentos, debutantes, formaturas e eventos. Estilos clássicos, românticos ou modernos — combinados ao seu look.",
+        priceFrom: "Sob consulta",
       },
     ],
   },
